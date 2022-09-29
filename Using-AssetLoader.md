@@ -1,0 +1,43 @@
+# AssetLoader
+
+
+### [This page is a work in progress]
+This plugin logs additional info to the console that may be helpful for modding. This can be viewed by:
+* Reading `BepInEx/LogOutput.log`
+* Setting `Logging.Console.Enabled` to `true` in `BepInEx/config/BepInEx.cfg`, which opens a console log window when launching the game.
+
+# Lunatea's Veil
+Upon launching the game with AssetLoader installed, AssetLoader will create the following directories in `BepInEx/plugins/AssetLoader/lv`:
+* `chr_infos` (Models, *not implemented yet*)
+* `sound` (Sound files)
+* `sound/bgm` (Background music)
+* `sound/ppt` (Cutscene voice clips)
+## Sound
+### **All sound files must be wav files.** If your wav file does not work in-game, try re-encoding the file.
+
+When a voice clip or BGM starts playing in-game, AssetLoader will log the type and ID of the sound clip like so:
+```
+[Info   :   Console] BGM BGM002
+[Info   :   Console] BGM BGM086
+[Info   :   Console] BGM BGM086
+[Info   :   Console] BGM BGM065
+[Info   :   Console] BGM BGM070
+[Info   :   Console] BGM BGM009_1
+[Info   :   Console] BGM BGM079
+[Info   :   Console] VOICE PPT_S19_000
+[Info   :   Console] VOICE PPT_S19_001
+[Info   :   Console] VOICE PPT_S19_002
+[Info   :   Console] VOICE PPT_S19_003
+[Info   :   Console] VOICE PPT_S19_004
+[Info   :   Console] VOICE PPT_S19_005
+[Info   :   Console] VOICE PPT_S19_006
+```
+To replace an audio clip, place a wav file in the following directories: (**The name of the file must be all lowercase.**)
+* `BGM`: `AssetLoader/lv/sound/bgm/<id>.wav`
+* `VOICE`: `AssetLoader/lv/sound/ppt/<id>.wav`
+
+ex. To replace `PPT_S19_004`, place the file in `AssetLoader/lv/sound/ppt/ppt_s19_004.wav`
+
+#### Sample files
+* Replace Popka's "Yo!" with "amogus" ([tweet](https://twitter.com/t4ils__/status/1546975436856446976)): [Download](https://github.com/entriphy/KPRS_Mods/raw/main/.github/example_files/ppt_s01_008.wav) (rename to `ppt_s01_008.wav`)
+* Replace Klonoa's "Huh?" in the Tat chase cuscene with whatever the "huh" sound is from idk ([tweet](https://twitter.com/t4ils__/status/1575601650227507201)): [Download](https://github.com/entriphy/KPRS_Mods/raw/main/.github/example_files/ppt_s19_004.wav) (rename to `ppt_s19_004.wav`)
