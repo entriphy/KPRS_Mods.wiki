@@ -1,7 +1,5 @@
-# AssetLoader
+# AssetLoader [WIP]
 
-
-### [This page is a work in progress]
 This plugin logs additional info to the console that may be helpful for modding. This can be viewed by:
 * Reading `BepInEx/LogOutput.log`
 * Setting `Logging.Console.Enabled` to `true` in `BepInEx/config/BepInEx.cfg`, which opens a console log window when launching the game.
@@ -13,7 +11,7 @@ Upon launching the game with AssetLoader installed, AssetLoader will create the 
 * `sound/bgm` (Background music)
 * `sound/ppt` (Cutscene voice clips)
 ## Sound
-### **All sound files must be wav files.** If your wav file does not work in-game, try re-encoding the file.
+**All sound files must be wav files.** If your wav file does not work in-game, try re-encoding the file.
 
 When a voice clip or BGM starts playing in-game, AssetLoader will log the type and ID of the sound clip like so:
 ```
