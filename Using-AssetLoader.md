@@ -5,16 +5,24 @@ This plugin logs additional info to the console that may be helpful for modding.
 * Setting `Logging.Console.Enabled` to `true` in `BepInEx/config/BepInEx.cfg`, which opens a console log window when launching the game.
 
 The following file formats are supported:
+* Beautify Profiles: `json`
 * Sound: `wav`
   * If your `wav` file does not work in-game, try re-encoding the file.
 * Models: `gltf` *(not implemented)*
 
 # Door to Phantomile
 Upon launching the game with AssetLoader installed, AssetLoader will create the following directories in `BepInEx/plugins/AssetLoader/dtp`:
+* `beautify` (Beautify profiles)
 * `sound` (Sound files)
 * `sound/bgm` (Background music)
 * `sound/se` (Sound effects)
 * `sound/voice` (Voice clips)
+
+## Beautify
+**Note: DTP's Beautify loader is currently buggy and may crash intermittently when applying a Beautify profile.**
+* AssetLoader will automatically load Beautify profiles from the `AssetLoader/dtp/beautify` directory if a Beautify profile for the current vision exists and log: `Loaded Beautify profile: <game_location>\bepinex\plugins\assetloader\dtp\beautify\<id>.json`.
+* To export the current vision's Beautify profile, press F4 while in-game. If successful, AssetLoader will log: `Wrote Beautify profile: <game_location>\bepinex\plugins\assetloader\dtp\beautify\<id>.json`.
+* To manually load the current vision's Beautify profile (i.e. refreshing after making changes), press F5.
 
 ## Sound
 When a sound clip starts playing in-game, AssetLoader will log the type and ID of the sound clip like so:
@@ -38,11 +46,17 @@ ex. To replace `s_v00502` (wahoo voice clip), place the file in `AssetLoader/dtp
 
 # Lunatea's Veil
 Upon launching the game with AssetLoader installed, AssetLoader will create the following directories in `BepInEx/plugins/AssetLoader/lv`:
+* `beautify` (Beautify profiles)
 * `chr_infos` (Models, *not implemented yet*)
 * `sound` (Sound files)
 * `sound/bgm` (Background music)
 * `sound/ppt` (Cutscene voice clips)
 * `sound/se` (Sound effects)
+
+## Beautify
+* AssetLoader will automatically load Beautify profiles from the `AssetLoader/lv/beautify` directory if a Beautify profile for the current vision exists and log: `Loaded Beautify profile: <game_location>\bepinex\plugins\assetloader\lv\beautify\<id>.json`.
+* To export the current vision's Beautify profile, press F4 while in-game. If successful, AssetLoader will log: `Wrote Beautify profile: <game_location>\bepinex\plugins\assetloader\lv\beautify\<id>.json`.
+* To manually load the current vision's Beautify profile (i.e. refreshing after making changes), press F5.
 
 ## Sound
 When a sound clip starts playing in-game, AssetLoader will log the type and ID of the sound clip like so:
