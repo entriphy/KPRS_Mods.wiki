@@ -17,7 +17,7 @@ Upon launching the game with AssetLoader installed, AssetLoader will create the 
 * `sound/voice` (Voice clips)
 
 ## Sound
-When a voice clip or BGM starts playing in-game, AssetLoader will log the type and ID of the sound clip like so:
+When a sound clip starts playing in-game, AssetLoader will log the type and ID of the sound clip like so:
 ```
 [Info   :   Console] se s_p00080
 [Info   :   Console] bgm bgm052
@@ -42,9 +42,10 @@ Upon launching the game with AssetLoader installed, AssetLoader will create the 
 * `sound` (Sound files)
 * `sound/bgm` (Background music)
 * `sound/ppt` (Cutscene voice clips)
+* `sound/se` (Sound effects)
 
 ## Sound
-When a voice clip or BGM starts playing in-game, AssetLoader will log the type and ID of the sound clip like so:
+When a sound clip starts playing in-game, AssetLoader will log the type and ID of the sound clip like so:
 ```
 [Info   :   Console] BGM BGM002
 [Info   :   Console] BGM BGM086
@@ -63,6 +64,7 @@ When a voice clip or BGM starts playing in-game, AssetLoader will log the type a
 ```
 To replace an audio clip, place a wav file in the following directories: (**The name of the file must be all lowercase.**)
 * `BGM`: `AssetLoader/lv/sound/bgm/<id>.wav`
+* `SE`: `AssetLoader/lv/sound/se/<id>.wav`
 * `VOICE`: `AssetLoader/lv/sound/ppt/<id>.wav`
 
 ex. To replace `PPT_S19_004`, place the file in `AssetLoader/lv/sound/ppt` as `ppt_s19_004.wav`.
