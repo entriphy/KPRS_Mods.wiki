@@ -13,10 +13,28 @@ The following file formats are supported:
 # Door to Phantomile
 Upon launching the game with AssetLoader installed, AssetLoader will create the following directories in `BepInEx/plugins/AssetLoader/dtp`:
 * `beautify` (Beautify profiles)
+* `bsb` (BScript files)
+* `bsb/action` (Entity/Action BScript files)
+* `bsb/demo` (Cutscene/Demo BScript files)
+* `bsb/field` (Vision/Field Bscript files)
 * `sound` (Sound files)
 * `sound/bgm` (Background music)
 * `sound/se` (Sound effects)
 * `sound/voice` (Voice clips)
+
+## BScript
+BScript (bsb) files are used for entity (`action`), cutscene (`demo`), and vision (`field`) scripts. These files can be extracted from `<game_location>/Klonoa_Data/StreamingAssets/StandaloneWindows64/datas/bs/[action|demo|field]` using a Unity asset ripping tool such as [AssetStudio](https://github.com/Perfare/AssetStudio).
+
+AssetLoader logs to the console whenever a bsb file is loaded:
+```
+[Info   :   Console] AssetLoader: Game is loading file bs/demo/demo000.bsb
+[Info   :   Console] AssetLoader: Game is loading file bs/action/p00.bsb
+[Info   :   Console] AssetLoader: Game is loading file bs/field/v110.bsb
+```
+
+To replace a bsb file, place a modified bsb file `<game_location>/BepInEx/plugins/AssetLoader/dtp/bsb/<bsb_type>/<file>.bsb`.
+
+ex. To replace `demo/demo000.bsb`, place the modified file in `AssetLoader/dtp/bsb/demo/` as `demo000.bsb`.
 
 ## Beautify
 **Note: DTP's Beautify loader is currently buggy and may crash intermittently when applying a Beautify profile.**
